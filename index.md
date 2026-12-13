@@ -46,7 +46,7 @@ If you're an NCSU student interested in doing research with me, you'll need to t
 
 - **Pseudorandom Bits for Low-Degree Modular Polynomials**  
    Chin Ho Lee, Shachar Lovett, Tejas Nareddy, Emanuele Viola  
-   ITCS 2027  
+   ITCS 2027 (Plenary Talk)  
   [ECCC](https://eccc.weizmann.ac.il/report/2026/251/)
 
 
